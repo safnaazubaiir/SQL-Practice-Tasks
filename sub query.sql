@@ -1,0 +1,10 @@
+select *from Employees;
+select *from Employees where Salary >45000;
+select Department, count(*) as total_employee from Employees group by department having total_employee>1;
+select *from Employees limit 4;
+select *from Employees where Department in ('HR', 'IT');
+select *from Employees where Salary between 25000 and 45000;
+select *from Employees where Employeename like '%a';
+select *from Employees where EmployeeName is null;
+select *from Employees where Salary>(select avg(Salary)from Employees);
+select *from Employees where Salary=(select max(Salary)from Employees);
